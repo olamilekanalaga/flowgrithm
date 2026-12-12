@@ -10,7 +10,7 @@ export const reviewRegistrationFieldLabels = {
   lastName: "Last name",
   companyName: "Company name",
   email: "Email address",
-  phone: "Company phone number",
+  phone: "Phone number",
   registrationNumber: "Companies House registration number",
   address: "Company address",
   postcode: "Postcode",
@@ -63,11 +63,9 @@ export function ReviewRegistrationFields({ logo, onLogoChange, onLogoRemove, val
     </div>
     <RegistrationTextField field="companyName" value={values.companyName} />
     <RegistrationTextField field="email" value={values.email} inputMode="email" required />
-    <div className={styles.paired}>
-      <RegistrationTextField field="phone" value={values.phone} />
-    </div>
+    <RegistrationTextField field="registrationNumber" value={values.registrationNumber} />
     <div className={`${styles.paired} ${styles.mobilePair}`}>
-      <RegistrationTextField field="registrationNumber" value={values.registrationNumber} />
+      <RegistrationTextField field="phone" value={values.phone} />
       <RegistrationTextField field="postcode" value={values.postcode} />
     </div>
     <Field label={reviewRegistrationFieldLabels.address}>
